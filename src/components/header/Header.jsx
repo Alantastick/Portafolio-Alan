@@ -1,7 +1,20 @@
+import Main from "../main/Main"
 import "./Header.css"
 const Header = () => {
   return (
-    <div className='cabecera'>Header del portafolio</div>
+    <header>
+      <na className="navbar__container">
+        <p className="navbar__logo">AlanTapia</p>
+        <ul className="navbar__menu">
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Sobre mi</a></li>
+          <li><a href="#">Proyectos</a></li>
+          <li><a href="#">Experiencia</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+      </na>
+      <Main/>
+    </header>
   )
 }
 
