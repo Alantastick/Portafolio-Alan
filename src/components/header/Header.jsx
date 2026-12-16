@@ -3,7 +3,7 @@ import "./Header.css"
 const Header = () => {
   return (
     <header>
-      <na className="navbar__container">
+      <nav className="navbar__container">
         <p className="navbar__logo">AlanTapia</p>
         <ul className="navbar__menu">
           <li><a href="#">Inicio</a></li>
@@ -12,7 +12,7 @@ const Header = () => {
           <li><a href="#">Experiencia</a></li>
           <li><a href="#">Contacto</a></li>
         </ul>
-      </na>
+      </nav>
       <Main/>
     </header>
   )
