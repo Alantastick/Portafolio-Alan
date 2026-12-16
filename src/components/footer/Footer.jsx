@@ -1,20 +1,21 @@
 import "./Footer.css"
+import mail from "../../assets/mail.svg"
 const Footer = () => {
   return (
-    <footer className="footer" id="contacto">
-      <div className="footer__container">
-        <p className="footer__logo">AlanTapia</p>
-        
-        <ul className="footer__menu">
-          <li><a href="#">Inicio</a></li>
-          <li><a href="#">Sobre mi</a></li>
-          <li><a href="#">Proyectos</a></li>
-          <li><a href="#">Experiencia</a></li>
-          <li><a href="#">Contacto</a></li>
-        </ul>
+    <footer className="container" id="contact">
+      <div className="fooder">
+          <h2 className="fooder__title">Contáctame</h2>
+          <div className="fooder__icons">
+              <a href="#" className="fa-brands fa-facebook"></a>
+              <a href="#" className="fa-brands fa-x"></a>
+              <a href="#" className="fa-brands fa-github"></a>
+              <a href="#" className="fa-brands fa-whatsapp"></a>
+          </div>
+          <p className="fooder__copy">Derechos reservados &copy;</p>
       </div>
-      
-      <p className="footer__copy">© 2026 AlanTapia - Todos los derechos reservados</p>
+      <figure className="fooder__img">
+          <img src={mail} alt="contacto" className="fooder__picture" />
+      </figure>
     </footer>
   )
 }
