@@ -1,11 +1,14 @@
 import { Link } from "react-router";
-
+import "./Login.css"
 const Login = () => {
   return (
-    <>
-      <h1>Página de login</h1>
-      <Link to ="/">Regresar</Link>
-    </>
+  <>
+    <div className="Login">
+      <h1>Login page</h1>
+      <Link to="/" className="btn btn__login">Regresar</Link>
+    </div>
+    
+  </>
   )
 }
 

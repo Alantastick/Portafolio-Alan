@@ -1,3 +1,48 @@
-.Proyect{
-    border: solid red 2px;
+.proyect {
+  background-color: var(--portfolio);
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.proyect__title {
+  color: var(--secondary);
+  font-size: 2.5rem;
+  text-decoration: underline;
+  margin-bottom: 3rem;
+}
+
+.proyect__container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.proyect__card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  width: 320px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.proyect__img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.proyect__name {
+  color: var(--secondary);
+  font-size: 1.5rem;
+  margin: 1rem 0 0.5rem 0;
+}
+
+.proyect__description {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
 }
